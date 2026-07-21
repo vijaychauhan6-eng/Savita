@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff6b9a,#ffd6e5);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow-x:hidden;
+}
+
+.wrap{
+    width:100%;
+    max-width:900px;
+    padding:25px;
+}
+
+.card{
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:35px;
+    text-align:center;
+    color:white;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.photo{
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid white;
+    box-shadow:0 0 30px rgba(255,255,255,.7);
+    margin-bottom:25px;
+}
+
+h1{
+    font-size:55px;
+    margin-bottom:10px;
+    text-shadow:2px 2px 8px rgba(0,0,0,.3);
+}
+
+h2{
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.candles{
+    font-size:35px;
+    margin-bottom:5px;
+}
+
+.flame{
+    display:inline-block;
+    animation:flicker .25s infinite alternate;
+}
+
+@keyframes flicker{
+from{
+transform:scale(1) rotate(-3deg);
+}
+to{
+transform:scale(1.15) rotate(3deg);
+}
+}
+
+.cake{
+    font-size:120px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+50%{
+transform:translateY(-10px);
+}
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+    margin:25px 0;
+}
+
+button{
+    background:#ff2d75;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff0f5d;
+}
+
+#msg{
+    display:none;
+    margin-top:25px;
+    font-size:28px;
+    color:#fff;
+    animation:fade .8s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.heart,.petal{
+position:fixed;
+pointer-events:none;
+font-size:28px;
+}
+
+@keyframes rise{
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes fall{
+to{
+transform:translateY(120vh) rotate(360deg);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="wrap">
+
+<div class="card">
+
+<img src="wife.jpg" class="photo" alt="Wife Photo">
+
+<h1>Happy Birthday ❤️</h1>
+
+<h2>My Beautiful Wife</h2>
+
+<div class="candles">
+<span class="flame">🕯️</span>
+<span class="flame">🕯️</span>
+<span class="flame">🕯️</span>
+<span class="flame">🕯️</span>
+<span class="flame">🕯️</span>
+</div>
+
+<div class="cake">🎂</div>
+
+<p>
+Every day with you is a blessing. Your smile fills my life with happiness and your love makes every moment beautiful.
+<br><br>
+On your birthday, I wish you endless joy, good health, laughter, and all your dreams come true.
+Thank you for being my best friend and the love of my life.
+❤️
+</p>
+
+<button onclick="document.getElementById('msg').style.display='block'">
+Open My Heart 💖
+</button>
+
+<div id="msg">
+🌹 Happy Birthday My Queen! 🌹
+<br><br>
+I will love you today, tomorrow and forever.
+❤️❤️❤️
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+// Floating Hearts
+for(let i=0;i<40;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.bottom="-40px";
+h.style.animation="rise "+(6+Math.random()*5)+"s linear infinite";
+h.style.animationDelay=Math.random()*6+"s";
+document.body.appendChild(h);
+}
+
+// Falling Roses
+for(let i=0;i<30;i++){
+let r=document.createElement("div");
+r.className="petal";
+r.innerHTML="🌹";
+r.style.left=Math.random()*100+"vw";
+r.style.top="-30px";
+r.style.animation="fall "+(8+Math.random()*5)+"s linear infinite";
+r.style.animationDelay=Math.random()*5+"s";
+document.body.appendChild(r);
+}
+
+</script>
+
+</body>
+</html>
