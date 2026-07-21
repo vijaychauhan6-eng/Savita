@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff8fa3,#ffc6d0,#fff0f5);
+
+    margin:0;
+    min-height:100vh;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    padding:40px 20px;
+}
+
+/* Floating Hearts */
+
+.heart{
+position:fixed;
+bottom:-50px;
+font-size:20px;
+animation:heartFloat linear infinite;
+pointer-events:none;
+opacity:.7;
+}
+
+@keyframes heartFloat{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+
+15%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* Rose Petals */
+
+.petal{
+position:fixed;
+top:-50px;
+font-size:28px;
+animation:petalFall linear infinite;
+pointer-events:none;
+}
+
+@keyframes petalFall{
+
+0%{
+transform:translateY(-60px) translateX(0) rotate(0);
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh) translateX(120px) rotate(720deg);
+opacity:0;
+}
+
+}
+
+/* Card */
+
+.card{
+
+width:850px;
+max-width:92%;
+padding:40px;
+border-radius:25px;
+
+background:rgba(255,255,255,.20);
+backdrop-filter:blur(18px);
+
+box-shadow:0 15px 45px rgba(0,0,0,.25);
+
+text-align:center;
+
+color:white;
+
+position:relative;
+
+z-index:5;
+
+}
+
+.photo{
+
+width:220px;
+height:220px;
+
+margin:auto;
+
+border-radius:50%;
+
+padding:8px;
+
+background:linear-gradient(45deg,#fff,#ffd6e7,#fff);
+
+box-shadow:0 0 35px rgba(255,255,255,.8);
+
+}
+
+.photo img{
+
+width:100%;
+height:100%;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:6px solid white;
+
+}
+
+h1{
+
+font-family:'Great Vibes',cursive;
+font-size:70px;
+margin-top:25px;
+
+}
+
+h2{
+
+margin-top:10px;
+
+font-size:28px;
+
+}
+
+.message{
+
+margin-top:25px;
+
+font-size:19px;
+
+line-height:1.9;
+
+}
+
+.signature{
+
+font-family:'Great Vibes',cursive;
+
+font-size:42px;
+
+margin-top:25px;
+
+}
+
+button{
+
+margin-top:25px;
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+background:white;
+
+color:#d63384;
+
+cursor:pointer;
+
+transition:.3s;
+
+font-weight:bold;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+#love{
+
+display:none;
+
+margin-top:20px;
+
+font-size:24px;
+
+font-weight:bold;
+
+animation:pop .8s;
+
+}
+
+@keyframes pop{
+
+from{
+transform:scale(.6);
+opacity:0;
+}
+
+to{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+.sparkle{
+
+position:fixed;
+
+color:white;
+
+animation:twinkle 2s infinite alternate;
+
+pointer-events:none;
+
+}
+
+@keyframes twinkle{
+
+from{
+opacity:.2;
+transform:scale(.6);
+}
+
+to{
+opacity:1;
+transform:scale(1.4);
+}
+
+}
+
+/* ===========================
+      Birthday Cake
+=========================== */
+
+.cake-container{
+    margin:35px auto;
+    display:flex;
+    justify-content:center;
+}
+
+.cake{
+    position:relative;
+    width:220px;
+    height:230px;
+}
+
+.plate{
+    position:absolute;
+    bottom:0;
+    width:240px;
+    height:18px;
+    left:-10px;
+    background:#ddd;
+    border-radius:50%;
+    box-shadow:0 5px 12px rgba(0,0,0,.3);
+}
+
+.layer{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    border-radius:12px;
+}
+
+.layer1{
+    bottom:18px;
+    width:200px;
+    height:70px;
+    background:#ff7aa2;
+}
+
+.layer2{
+    bottom:88px;
+    width:150px;
+    height:60px;
+    background:#ff96b7;
+}
+
+.icing{
+    position:absolute;
+    bottom:140px;
+    left:50%;
+    transform:translateX(-50%);
+    width:160px;
+    height:22px;
+    background:#fff;
+    border-radius:20px;
+    box-shadow:
+    0 8px 0 #fff,
+    -40px 12px 0 -8px #fff,
+    40px 12px 0 -8px #fff;
+}
+
+.candles{
+    position:absolute;
+    bottom:160px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:28px;
+}
+
+.candle{
+    width:10px;
+    height:45px;
+    background:repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        #ffffff 4px,
+        #ff5f7f 4px,
+        #ff5f7f 8px
+    );
+    border-radius:4px;
+    position:relative;
+}
+
+.flame{
+    position:absolute;
+    width:16px;
+    height:22px;
+    left:50%;
+    transform:translateX(-50%);
+    top:-20px;
+    background:radial-gradient(circle,#fff176 20%,orange 55%,red 100%);
+    border-radius:50% 50% 50% 50%;
+    animation:flicker .18s infinite alternate;
+    box-shadow:0 0 18px gold;
+}
+
+@keyframes flicker{
+
+0%{
+transform:translateX(-50%) scale(1) rotate(-2deg);
+opacity:.9;
+}
+
+50%{
+transform:translateX(-50%) scale(1.12) rotate(2deg);
+opacity:1;
+}
+
+100%{
+transform:translateX(-50%) scale(.9) rotate(-1deg);
+opacity:.85;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="photo">
+<img src="wife.jpg" alt="My Beautiful Wife">
+</div>
+
+<div class="cake-container">
+
+    <div class="cake">
+
+        <div class="candles">
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+        </div>
+
+        <div class="icing"></div>
+
+        <div class="layer layer1"></div>
+        <div class="layer layer2"></div>
+
+        <div class="plate"></div>
+
+    </div>
+
+</div>
+
+<h1>Happy Birthday</h1>
+
+<h2>❤️ My Beautiful Wife ❤️</h2>
+
+<div class="message">
+
+My Dearest Love,
+
+<br><br>
+
+On this beautiful day, I thank God for blessing my life with someone as wonderful as you.
+
+Your smile brightens every moment, your kindness fills our home with happiness, and your love makes my world complete.
+
+Every day spent with you is my favorite memory, and every tomorrow with you is my biggest dream.
+
+Thank you for being my best friend, my greatest strength, and the love of my life.
+
+May your birthday be filled with endless joy, beautiful surprises, and all the love you deserve.
+
+I promise to love, respect, and cherish you today, tomorrow, and forever.
+
+</div>
+
+<div class="signature">
+
+Forever Yours ❤️
+
+</div>
+
+<button onclick="document.getElementById('love').style.display='block'">
+
+Click for a Surprise 🎁
+
+</button>
+
+<div id="love">
+
+💖 Happy Birthday My Queen! 💖
+
+<br><br>
+
+🌹 I Love You More Than Words Can Ever Express 🌹
+
+</div>
+
+</div>
+
+<script>
+
+/* Hearts */
+
+for(let i=0;i<35;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(6+Math.random()*5)+"s";
+
+h.style.animationDelay=Math.random()*5+"s";
+
+h.style.fontSize=(15+Math.random()*25)+"px";
+
+document.body.appendChild(h);
+
+}
+
+/* Rose Petals */
+
+const flowers=["🌹","🌺","🌸"];
+
+for(let i=0;i<35;i++){
+
+let p=document.createElement("div");
+
+p.className="petal";
+
+p.innerHTML=flowers[Math.floor(Math.random()*flowers.length)];
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=(8+Math.random()*6)+"s";
+
+p.style.animationDelay=Math.random()*8+"s";
+
+document.body.appendChild(p);
+
+}
+
+/* Sparkles */
+
+for(let i=0;i<70;i++){
+
+let s=document.createElement("div");
+
+s.className="sparkle";
+
+s.innerHTML="✦";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.fontSize=(8+Math.random()*14)+"px";
+
+s.style.animationDelay=Math.random()*2+"s";
+
+document.body.appendChild(s);
+
+}
+
+document.querySelectorAll(".flame").forEach(flame=>{
+
+    flame.addEventListener("click",function(){
+
+        this.style.transition="0.6s";
+        this.style.opacity="0";
+        this.style.transform="translateX(-50%) scale(0)";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
